@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Agente de Vendas IA</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h2>🤖 Agente IA</h2>
+            </div>
+            <nav class="menu">
+                <a href="#" class="menu-item active">
+                    <span>📊</span> Dashboard
+                </a>
+                <a href="#" class="menu-item">
+                    <span>💬</span> Conversas
+                </a>
+                <a href="#" class="menu-item">
+                    <span>⚙️</span> Configurações
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Conteúdo Principal -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <div>
+                    <h1>Dashboard</h1>
+                    <p class="subtitle">Acompanhe o desempenho do seu agente de vendas</p>
+                </div>
+                <div class="empresa-info">
+                    <div class="empresa-avatar">CB</div>
+                    <div>
+                        <strong id="empresa-nome">Carregando...</strong>
+                        <p class="empresa-id" id="empresa-id">ID: ---</p>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Cards de Estatísticas -->
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        💬
+                    </div>
+                    <div class="stat-info">
+                        <p class="stat-label">Total de Conversas</p>
+                        <h2 class="stat-value" id="total-conversas">0</h2>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        🎯
+                    </div>
+                    <div class="stat-info">
+                        <p class="stat-label">Conversas Ativas</p>
+                        <h2 class="stat-value" id="conversas-ativas">0</h2>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        ✅
+                    </div>
+                    <div class="stat-info">
+                        <p class="stat-label">Agendamentos</p>
+                        <h2 class="stat-value" id="agendamentos">0</h2>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                        📈
+                    </div>
+                    <div class="stat-info">
+                        <p class="stat-label">Taxa de Conversão</p>
+                        <h2 class="stat-value" id="taxa-conversao">0%</h2>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Lista de Conversas -->
+            <section class="conversas-section">
+                <div class="section-header">
+                    <h2>Últimas Conversas</h2>
+                    <button id="refresh-btn" class="refresh-btn">🔄 Atualizar</button>
+                </div>
+
+                <div class="conversas-list" id="conversas-list">
+                    <!-- Será preenchido via JavaScript -->
+                    <div class="loading">Carregando conversas...</div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Modal de Conversa Completa -->
+    <div id="conversa-modal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Detalhes da Conversa</h2>
+                <button class="close-modal">✕</button>
+            </div>
+            <div class="modal-body" id="modal-body">
+                <!-- Mensagens serão inseridas aqui -->
+            </div>
+        </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

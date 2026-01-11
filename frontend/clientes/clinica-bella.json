@@ -1,0 +1,21 @@
+{
+  "empresa_id": "b2Bu6QNrxMT9bP88Miip",
+  "nome": "Clínica Bella Estética",
+  "nicho": "clinica_estetica",
+  "avatar": "CB",
+  "logo": null,
+  "tema": {
+    "cor_primaria": "#667eea",
+    "cor_secundaria": "#764ba2",
+    "cor_fundo": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)"
+  },
+  "mensagem_boas_vindas": {
+    "titulo": "Olá! 👋 Sou a Sofia, consultora da Clínica Bella Estética.",
+    "subtitulo": "Como posso te ajudar hoje?"
+  },
+  "contato": {
+    "telefone": "+5511999999999",
+    "email": "contato@clinicabella.com",
+    "site": "www.clinicabella.com"
+  }
+}

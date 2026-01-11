@@ -1,0 +1,21 @@
+{
+  "empresa_id": "CRIAR_NO_FIREBASE",
+  "nome": "Nome da Empresa",
+  "nicho": "clinica_estetica",
+  "avatar": "XX",
+  "logo": "url_da_imagem.png",
+  "tema": {
+    "cor_primaria": "#667eea",
+    "cor_secundaria": "#764ba2",
+    "cor_fundo": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)"
+  },
+  "mensagem_boas_vindas": {
+    "titulo": "Olá! Sou [NOME], [FUNÇÃO] da [EMPRESA].",
+    "subtitulo": "Como posso te ajudar?"
+  },
+  "contato": {
+    "telefone": "+5511999999999",
+    "email": "contato@empresa.com",
+    "site": "www.empresa.com"
+  }
+}

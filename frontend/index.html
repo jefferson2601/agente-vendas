@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat - Clínica Bella Estética</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Botão flutuante para abrir o chat -->
+    <div id="chat-button" class="chat-button">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        </svg>
+    </div>
+
+    <!-- Widget do Chat -->
+    <div id="chat-widget" class="chat-widget hidden">
+        <!-- Cabeçalho -->
+        <div class="chat-header">
+            <div class="header-info">
+                <div class="avatar">CB</div>
+                <div>
+                    <h3>Clínica Bella</h3>
+                    <span class="status">● Online</span>
+                </div>
+            </div>
+            <button id="close-chat" class="close-btn">✕</button>
+        </div>
+
+        <!-- Área de mensagens -->
+        <div id="chat-messages" class="chat-messages">
+            <!-- Mensagem de boas-vindas -->
+            <div class="message bot-message">
+                <div class="message-avatar">CB</div>
+                <div class="message-content">
+                    <p>Olá! 👋 Sou a Sofia, consultora da Clínica Bella Estética.</p>
+                    <p>Como posso te ajudar hoje?</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Input de mensagem -->
+        <div class="chat-input-container">
+            <input 
+                type="text" 
+                id="chat-input" 
+                placeholder="Digite sua mensagem..."
+                autocomplete="off"
+            >
+            <button id="send-button" class="send-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Indicador de digitação -->
+        <div id="typing-indicator" class="typing-indicator hidden">
+            <div class="typing-dot"></div>
+            <div class="typing-dot"></div>
+            <div class="typing-dot"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

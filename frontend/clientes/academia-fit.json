@@ -1,0 +1,21 @@
+{
+  "empresa_id": "AINDA_NAO_CRIADO",
+  "nome": "Academia FitMax",
+  "nicho": "academia",
+  "avatar": "FM",
+  "logo": null,
+  "tema": {
+    "cor_primaria": "#f2994a",
+    "cor_secundaria": "#f2c94c",
+    "cor_fundo": "linear-gradient(135deg, #f2994a 0%, #f2c94c 100%)"
+  },
+  "mensagem_boas_vindas": {
+    "titulo": "Fala! 💪 Sou o Carlos, consultor fitness da Academia FitMax.",
+    "subtitulo": "Pronto para transformar seu corpo?"
+  },
+  "contato": {
+    "telefone": "+5511988888888",
+    "email": "contato@academiafit.com",
+    "site": "www.academiafit.com"
+  }
+}
